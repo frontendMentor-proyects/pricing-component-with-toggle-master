@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import "tailwindcss";
+
+
+
+@theme {
+    --color-blue-50: hsl(240,78%,98%);
+    --color-gray-650: hsl(233,13%,49%);
+    --color-gray-700: hsl(232,13%,33%);
+
+    --color-linearFrom: hsl(237,73%,79%);
+    --color-linearTo: hsl(238,63%,64%);
+
+    --font-monserrat: "Montserrat", sans-serif;
+    --text-body: 15px;
+}
